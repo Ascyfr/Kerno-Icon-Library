@@ -1,94 +1,300 @@
 # Kerno Icons
 
-![Kerno Icons Preview](./image.webp)
+<p align="center">
+  <img src="./image.webp" alt="Kerno Icons Preview" width="100%">
+</p>
 
-A handcrafted monochromatic SVG icon library on a `24 × 24` optical grid with **265 original icons** across **20 categories**, inspired by Apple's continuous-curvature geometry and SF Symbols rendering modes.
+<p align="center">
+  <strong>One library. 265 handcrafted icons. Infinite ways to use them.</strong>
+</p>
 
-Ships as a single zero-dependency HTML browser/inspector with live customization, instant export, and AI-agent-ready documentation.
+<p align="center">
+  A monochromatic SVG icon system built for interfaces that value precision, consistency, and detail.
+  Designed on a 24 × 24 optical grid, inspired by Apple's icon geometry and SF Symbols rendering philosophy.
+</p>
 
-## Highlights
+<p align="center">
+  <strong>265 Icons</strong> · <strong>20 Categories</strong> · <strong>3 Rendering Modes</strong> · <strong>Zero Dependencies</strong>
+</p>
 
-* **265 icons across 20 categories** - General, Navigation, Interface, Arrows, Communication, Social, Media, Files, Devices, System, Security, Editing, Development, Cloud, Shopping, Weather, Time, People, Symbols, and Miscellaneous.
+---
 
-* **3 rendering modes** - Switch live between:
+## Overview
 
-  * **SF Style (`hierarchical`)**: Two-layer depth with translucent secondary fills (`fill-opacity="0.24–0.28"`) beneath crisp primary strokes and glyphs (60 handcrafted overrides + automatic synthesis for the rest).
+**Kerno Icons** is a handcrafted SVG icon library with its own browser-based inspector, customization engine, and export workflow.
 
-  * **Solid**: Filled silhouettes with `fill-rule="evenodd"` cutouts (**181 solid variants**).
+Every icon is designed around a consistent visual language: balanced proportions, carefully considered negative space, clean geometry, and smooth rounded contours.
 
-  * **Outline**: Uniform rounded strokes with continuous-curvature squircles.
+The entire experience lives inside a single `index.html` file. No build tools, package installations, frameworks, or external dependencies are required.
 
-* **Custom color picker** - Set any hex color globally in Display settings or per icon in the inspector modal. Exports automatically embed your chosen color (or preserve `currentColor` at default).
+Browse the collection, customize individual icons, inspect their SVG source, and export production-ready assets in seconds.
 
-* **Stroke on/off toggle** - Turn strokes off with a single switch for clean fill-only icons; automatically disables the stroke-width slider and strips strokes from exported SVG/HTML.
+## The Collection
 
-* **Live inspector & optical grid** - Toggle between dark and light preview surfaces, overlay the `24px` keyline grid, adjust size (`16–128px`) and stroke weight (`1–2.5px`), and browse with arrow keys.
+265 original icons organized into 20 carefully structured categories.
 
-* **Instant exports** - One-click **Copy SVG**, **Download SVG**, **Copy HTML**, **Copy Name**, and expandable **SVG Source** drawer.
+| Category | Coverage |
+|---|---|
+| General | Common interface elements and everyday actions |
+| Navigation | Menus, directions, panels, and navigation controls |
+| Interface | UI components, controls, and layout elements |
+| Arrows | Directional indicators and movement |
+| Communication | Messaging, calls, and conversations |
+| Social | Social platforms and community interactions |
+| Media | Audio, video, playback, and entertainment |
+| Files | Documents, folders, and file operations |
+| Devices | Computers, phones, and hardware |
+| System | Settings, preferences, and system controls |
+| Security | Privacy, protection, and authentication |
+| Editing | Creation, adjustment, and formatting |
+| Development | Code, terminals, and developer tools |
+| Cloud | Storage, synchronization, and connectivity |
+| Shopping | Commerce, payments, and purchases |
+| Weather | Atmospheric conditions and forecasts |
+| Time | Clocks, calendars, and scheduling |
+| People | Profiles, users, and account elements |
+| Symbols | Mathematical and general-purpose symbols |
+| Miscellaneous | Additional utility and specialized icons |
 
-* **Keyboard-first** - Press `/` or `⌘K` / `Ctrl+K` to search, `←` / `→` to step through icons in the inspector, and `Esc` to close.
+## Rendering Modes
 
-* **Zero dependencies** - No build step, no npm packages, no external CDN fonts or scripts.
+Three distinct rendering styles. One consistent design language.
 
-## Quick Start
+### 01. SF Style
 
-1. Open `index.html` directly in any modern browser.
+A hierarchical rendering system inspired by SF Symbols.
 
-2. Search by name, category, or keyword (e.g. `lock`, `wifi`, `calendar`, `code`).
+Uses layered visual depth through translucent secondary fills (`fill-opacity="0.24–0.28"`) beneath crisp primary strokes and glyphs.
 
-3. Pick your mode (**SF Style**, **Solid**, or **Outline**), adjust **Size**, **Stroke width**, **Show strokes**, and **Color**.
+- 60 handcrafted hierarchical overrides.
+- Automatic synthesis for the remaining icons.
+- Subtle depth without compromising legibility.
 
-4. Click any icon to inspect, preview on light/dark surfaces, and copy or download the SVG.
+### 02. Solid
 
-## Usage Examples
+Bold, filled silhouettes designed for high-contrast interfaces.
 
-### Inline HTML
+- 181 handcrafted solid variants.
+- `fill-rule="evenodd"` for internal cutouts.
+- Clean, recognizable shapes.
 
+### 03. Outline
+
+A minimal outline treatment with consistent rounded strokes.
+
+- Uniform stroke styling.
+- Rounded caps and joins.
+- Carefully balanced visual weight.
+- Smooth, continuous-curvature-inspired contours.
+
+## Customization Studio
+
+The built-in inspector gives you control over how every icon looks and behaves.
+
+**Color**
+
+Choose any hexadecimal color globally through Display settings or customize individual icons directly inside the inspector. Exported SVGs automatically apply your selected color while preserving `currentColor` at the default setting.
+
+**Stroke Control**
+
+Toggle strokes on or off globally.
+
+When disabled, the stroke-width control becomes unavailable and exported SVG/HTML automatically has its strokes removed.
+
+**Optical Grid**
+
+Overlay a 24 × 24 keyline grid to inspect icon proportions, alignment, and spacing.
+
+**Preview Surfaces**
+
+Switch between light and dark backgrounds to evaluate contrast and visibility.
+
+**Size & Weight**
+
+| Setting | Range |
+|---|---|
+| Icon size | 16–128 px |
+| Stroke width | 1–2.5 px |
+| Grid | 24 × 24 |
+| Color | Any valid hex color |
+
+## Built-in Inspector
+
+Click any icon to open its detailed inspector.
+
+Inspect the icon at different sizes, compare rendering modes, test light and dark surfaces, and examine its underlying SVG source.
+
+Every icon comes with an instant export workflow:
+
+- **Copy SVG** - Copy the complete SVG markup.
+- **Download SVG** - Save the icon as an SVG file.
+- **Copy HTML** - Copy ready-to-use HTML markup.
+- **Copy Name** - Copy the icon's identifier.
+- **SVG Source** - Expand and inspect the original SVG source.
+
+No manual extraction or additional tooling required.
+
+## Keyboard Shortcuts
+
+Designed to work just as well without a mouse.
+
+| Shortcut | Action |
+|---|---|
+| `/` | Focus icon search |
+| `Ctrl + K` | Open search |
+| `⌘ + K` | Open search on macOS |
+| `←` | Previous icon in inspector |
+| `→` | Next icon in inspector |
+| `Esc` | Close inspector |
+
+## Getting Started
+
+No installation. No dependencies. No build process.
+
+**1. Open the library**
+
+Open `index.html` directly in any modern browser.
+
+**2. Find an icon**
+
+Search by name, category, or keyword. Try `lock`, `wifi`, `calendar`, or `code`.
+
+**3. Customize**
+
+Choose between SF Style, Solid, and Outline. Adjust the size, stroke weight, display color, and preview surface.
+
+**4. Export**
+
+Open an icon, inspect its source, and copy or download the SVG.
+
+That's it. Your icon is ready to use.
+
+## Usage
+
+### HTML / Inline SVG
+
+Copy the exported markup directly into your HTML.
+
+**Outline**
+
+```html
+<svg
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"
+>
+  <!-- Paste exported icon paths here -->
+</svg>
 ```
-<!-- Outline -->
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <!-- paths from Kerno Inspector -->
-</svg>
 
-<!-- Solid -->
-<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-  <!-- paths from Kerno Inspector -->
-</svg>
+**Solid**
 
-<!-- SF Style (Hierarchical) -->
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-  <!-- layered fill-opacity + primary paths from Kerno Inspector -->
+```html
+<svg
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="currentColor"
+  aria-hidden="true"
+>
+  <!-- Paste exported icon paths here -->
 </svg>
-
 ```
+
+**SF Style (Hierarchical)**
+
+```html
+<svg
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  aria-hidden="true"
+>
+  <!-- Paste exported hierarchical icon layers here -->
+</svg>
+```
+
+For accurate rendering, use the complete SVG markup generated by the Kerno inspector rather than mixing paths from different rendering modes.
 
 ### React / JSX
 
-When pasting an exported SVG into JSX, convert these attributes to camelCase:
+When embedding exported SVG markup into JSX, convert SVG attributes to their React-compatible camelCase equivalents.
 
-* `fill-rule` → `fillRule`
+| SVG attribute | JSX attribute |
+|---|---|
+| `fill-rule` | `fillRule` |
+| `fill-opacity` | `fillOpacity` |
+| `stroke-width` | `strokeWidth` |
+| `stroke-linecap` | `strokeLinecap` |
+| `stroke-linejoin` | `strokeLinejoin` |
+| `stroke-opacity` | `strokeOpacity` |
 
-* `fill-opacity` → `fillOpacity`
+Keep `aria-hidden="true"` on decorative icons. For icon-only interactive buttons, provide an accessible `aria-label` on the button.
 
-* `stroke-width` → `strokeWidth`
+## AI Agent Integration
 
-* `stroke-linecap` → `strokeLinecap`
+Kerno includes dedicated documentation for AI coding agents and automated development workflows.
 
-* `stroke-linejoin` → `strokeLinejoin`
+**[Read KERNO_ICONS_AGENT_DOCS.md](./KERNO_ICONS_AGENT_DOCS.md)**
 
-* `stroke-opacity` → `strokeOpacity`
+The integration reference includes:
 
-Keep `aria-hidden="true"` on decorative icons and place `aria-label` on standalone icon buttons.
+- The complete, verified catalog of all 265 icon IDs.
+- Icon identification and selection rules.
+- Programmatic JavaScript API documentation.
+- SVG rendering and export instructions.
+- Color customization and stroke handling.
+- Implementation guidance for generated interfaces.
 
-## AI Agent Documentation
+### Available JavaScript API
 
-See [KERNO_ICONS_AGENT_DOCS.md](https://www.google.com/search?q=.%2FKERNO_ICONS_AGENT_DOCS.md) for the complete AI-agent integration reference, including the programmatic JS API (`renderSvg`, `buildExportSvg`, `applyExportColor`, `applyStrokeToggle`) and the full verified catalog of all 265 icon IDs.
+| Function | Purpose |
+|---|---|
+| `renderSvg` | Render an icon as SVG |
+| `buildExportSvg` | Build export-ready SVG markup |
+| `applyExportColor` | Apply the selected export color |
+| `applyStrokeToggle` | Apply stroke visibility settings |
 
-## Repository Contents
+Refer to the agent documentation for the actual function signatures, parameters, and integration requirements.
 
-| File | Description | 
-| ----- | ----- | 
-| `index.html` | Self-contained icon library browser, customizer, and SVG exporter | 
-| `KERNO_ICONS_AGENT_DOCS.md` | Full icon ID catalog and integration rules for AI coding agents | 
-| `README.md` | Project overview and usage guide |
-| `image.webp` | Open Graph / README preview banner | 
+## Project Structure
+
+```text
+kerno-icons/
+│
+├── index.html
+│   └── Complete icon browser, inspector,
+│       customization studio, and exporter
+│
+├── KERNO_ICONS_AGENT_DOCS.md
+│   └── Full icon catalog and AI integration reference
+│
+├── README.md
+│   └── Project overview and documentation
+│
+└── image.webp
+    └── README preview and Open Graph banner
+```
+
+## Design Philosophy
+
+Kerno is built around a simple principle: icons should feel like part of the interface, not decorations placed on top of it.
+
+Consistent geometry, intentional spacing, optical balance, and restrained visual detail guide the entire collection.
+
+No unnecessary complexity. No inconsistent visual language. Just carefully crafted icons that work together.
+
+---
+
+<p align="center">
+  <strong>Kerno Icons</strong>
+  <br>
+  Crafted with precision. Built for interfaces.
+</p>
