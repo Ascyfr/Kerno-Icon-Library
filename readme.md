@@ -1,6 +1,6 @@
 # Kerno Icons
 
-[/image.webp]
+![Kerno Icons Preview](./image.webp)
 
 A handcrafted monochromatic SVG icon library on a `24 × 24` optical grid with **265 original icons** across **20 categories**, inspired by Apple's continuous-curvature geometry and SF Symbols rendering modes.
 
