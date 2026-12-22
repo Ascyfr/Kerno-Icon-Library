@@ -83,6 +83,4 @@ See [KERNO\_ICONS\_AGENT\_DOCS.md](https://www.google.com/search?q=.%2FKERNO_ICO
 
 ---
 
-## License
-
-Add your preferred license (e.g. [MIT](https://www.google.com/search?q=LICENSE)).
+# Made by Ascy
