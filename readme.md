@@ -8,9 +8,9 @@ Ships as a single zero-dependency HTML browser/inspector with live customization
 
 ## Highlights
 
-* **265 icons across 20 categories** — General, Navigation, Interface, Arrows, Communication, Social, Media, Files, Devices, System, Security, Editing, Development, Cloud, Shopping, Weather, Time, People, Symbols, and Miscellaneous.
+* **265 icons across 20 categories** - General, Navigation, Interface, Arrows, Communication, Social, Media, Files, Devices, System, Security, Editing, Development, Cloud, Shopping, Weather, Time, People, Symbols, and Miscellaneous.
 
-* **3 rendering modes** — Switch live between:
+* **3 rendering modes** - Switch live between:
 
   * **SF Style (`hierarchical`)**: Two-layer depth with translucent secondary fills (`fill-opacity="0.24–0.28"`) beneath crisp primary strokes and glyphs (60 handcrafted overrides + automatic synthesis for the rest).
 
@@ -18,17 +18,17 @@ Ships as a single zero-dependency HTML browser/inspector with live customization
 
   * **Outline**: Uniform rounded strokes with continuous-curvature squircles.
 
-* **Custom color picker** — Set any hex color globally in Display settings or per icon in the inspector modal. Exports automatically embed your chosen color (or preserve `currentColor` at default).
+* **Custom color picker** - Set any hex color globally in Display settings or per icon in the inspector modal. Exports automatically embed your chosen color (or preserve `currentColor` at default).
 
-* **Stroke on/off toggle** — Turn strokes off with a single switch for clean fill-only icons; automatically disables the stroke-width slider and strips strokes from exported SVG/HTML.
+* **Stroke on/off toggle** - Turn strokes off with a single switch for clean fill-only icons; automatically disables the stroke-width slider and strips strokes from exported SVG/HTML.
 
-* **Live inspector & optical grid** — Toggle between dark and light preview surfaces, overlay the `24px` keyline grid, adjust size (`16–128px`) and stroke weight (`1–2.5px`), and browse with arrow keys.
+* **Live inspector & optical grid** - Toggle between dark and light preview surfaces, overlay the `24px` keyline grid, adjust size (`16–128px`) and stroke weight (`1–2.5px`), and browse with arrow keys.
 
-* **Instant exports** — One-click **Copy SVG**, **Download SVG**, **Copy HTML**, **Copy Name**, and expandable **SVG Source** drawer.
+* **Instant exports** - One-click **Copy SVG**, **Download SVG**, **Copy HTML**, **Copy Name**, and expandable **SVG Source** drawer.
 
-* **Keyboard-first** — Press `/` or `⌘K` / `Ctrl+K` to search, `←` / `→` to step through icons in the inspector, and `Esc` to close.
+* **Keyboard-first** - Press `/` or `⌘K` / `Ctrl+K` to search, `←` / `→` to step through icons in the inspector, and `Esc` to close.
 
-* **Zero dependencies** — No build step, no npm packages, no external CDN fonts or scripts.
+* **Zero dependencies** - No build step, no npm packages, no external CDN fonts or scripts.
 
 ## Quick Start
 
